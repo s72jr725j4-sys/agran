@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<squad nick="ESP">
+    <name>Hispania</name>
+    <email></email>
+    <picture>parche_ca.paa</picture>
+    <member id="76561198024760303" nick="agran">
+        <name>Agustin</name>
+        <email></email>
+    </member>
+</squad>
